@@ -1,0 +1,10 @@
+# GameMaker Studio 2 ignores
+*.zip
+*.exe
+*.apk
+*.aab
+*.yyz
+/options/local/
+/.yy/
+*_crash.cache
+*.log
